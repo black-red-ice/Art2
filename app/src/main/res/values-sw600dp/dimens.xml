@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="main_padding">48dp</dimen>
+    <dimen name="task_item_padding">24dp</dimen>
+</resources>
